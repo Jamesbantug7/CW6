@@ -1,6 +1,5 @@
 import React, { Component } from 'react';
 import { DropdownButton, Dropdown } from 'react-bootstrap';
-import List from './List';
 
 class FilteredList extends Component {
     constructor(props) {
@@ -38,11 +37,6 @@ class FilteredList extends Component {
                     <Dropdown.Item eventKey="Fruit">Fruit</Dropdown.Item>
                     <Dropdown.Item eventKey="Vegetable">Vegetables</Dropdown.Item>
                 </DropdownButton>
-
-                <input type="text" placeholder="Search" onChange={this.onSearch} />
-
-                {/* Renders the filtered list */}
-                <List items={this.props.items.filter(this.filterItem)} />
             </div>
         );
     }
