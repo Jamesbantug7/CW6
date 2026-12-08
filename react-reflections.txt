@@ -1,0 +1,41 @@
+REACT REFLECTION RESPONSES
+CW-06 - JavaScript - React
+Date: 12/8/2026
+
+
+1. Component Design & Reusability
+==============================
+
+This improves code reusability because each function is used created in isolation which allows it to adapt to other situations trying to use similar implementation. It supports maintainability because since these functions are isolated, it would not be affected by any bugs in other places of the code.
+
+
+
+2. State vs Props in UI Management
+===============================
+
+In react the difference between states and props is that states hold data for a component, and props send data from parent component to child component. States are mutable and props are not. States are for managing data that can change over time in a component and props are used just for sending data from a parent to a child.
+
+
+
+3. Asset Organization & Scalability
+================================
+
+I would continue adding subclasses to keep everything structured correctly and to prevent modification of an existing class. I would keep assets in a specific folder for easy access and share css files between similar pages. Lastly, I would keep a function library for easy access to important functions and organization.
+
+
+
+4. DOM vs React's Virtual DOM
+==========================
+
+React's reconciliation automatically calculates and updates the necessary parts of the UI based on state changes, which makes declarative code easier to manage than manually tracking elements with getElementById. By altering it's managed DOM directly, you risk completely breaking react. One downside to react is there is a slight performance overhead which can slow speed a bit.
+
+
+
+5. UI/UX Decisions for Learning & Accessibility
+============================================
+
+Screen readers can read out loud whatever element the user is tabbed over one the screen. The filter applied is highlighted to make it easier to see which is being selected. Virtual DOM is hard to grasp for beginners because it's almost like learning multiple coding languages at once that do completely different things.
+
+
+---
+End of Document
